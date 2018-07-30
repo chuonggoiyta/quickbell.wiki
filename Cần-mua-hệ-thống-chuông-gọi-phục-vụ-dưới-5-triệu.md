@@ -1,0 +1,9 @@
+Hỏi: Đầu tháng 8 tôi có kế hoạch sẽ khai trương nhà hàng bán đồ ăn của Hàn Quốc, tôi có dự định sẽ lắp đặt hệ thống gọi phục vụ cho nhà hàng của mình, tôi cần lắp khoảng 10 nút chuông để bàn và 1 màn hình hiển thị với ngân sách đâu tư từ 5 triệu đổ xuống, vậy tôi muốn nhận được tư vấn nên lắp loại nào thì phù hợp nhất, rất mong nhận được câu trả lời sớm.
+( Bùi Tuấn Vũ)
+
+Trả lời: Chào Anh Vũ anh đang có dự định sẽ lắp đặt hệ thống chuông gọi phục vụ không dây cho nhà hàng của mình với số lượng là 10 nút và 1 màn hình hiển thị, ngân sách đầu tư là 5 triệu VNĐ, tuy nhiên anh vẫn chưa lựa chọn được dòng sản phẩm phù hợp.
+
+Với kinh nghiêm nhân viên tư vấn bán hàng lâu năm tôi xin khuyên anh như sau:
+- với ngân sách và yêu cầu hiện tại có lẽ nút chuông gọi phục vụ không dây Quick bell C-100 sẽ là dòng sản phẩm phù hợp nhất với yêu cầu của anh, Quick bell là dòng sản phẩm của Hàn Quốc có giá thành rất rẻ, chỉ 100,000 VNĐ/ nút như vậy mua 10 nút chi phí sẽ khoảng 1000,000 VNĐ, màn hình hiển thị cuộc gọi của Quick bell khoảng 2 triệu và máy quản lý cuộc gọi 900,000 VNĐ như vậy tổng chi phí hết khoảng 4.000.000 VNĐ là anh đã có một hệ thống chuông gọi phục vụ không dây tiện ích sử dụng trong nhà hàng mình rồi đấy.
+
+Hệ thống chuông gọi phục vụ không dây Quick bell có khoảng cách kết nối lên đến 150m tín hiệu truyền tin rõ ràng chắc chắn ràng nó sẽ không làm bạn phải thất vọng đâu, đây là một trong những dòng sản phẩm bán chạy và được các nhà hàng lựa chọn lắp đặt nhiều nhất, giá rẻ, khoảng cách kết nối xa, mang lại nhiều tiện lợi chắc chắn đây sẽ là một sự lựa chọn tuyệt vời nhất, ngoài ra anh có thể tham khảo báo giá các dòng sản phẩm chuông gọi phụ vụ tại link: [http://www.quickbell.vn/bang-bao-gia-chuong-goi-phuc-vu-2018-tai-sieu-thi-chuong-goi-quick-bell.html](http://www.quickbell.vn/bang-bao-gia-chuong-goi-phuc-vu-2018-tai-sieu-thi-chuong-goi-quick-bell.html)
