@@ -13,7 +13,9 @@ Dòng sản phẩm của ringo cũng có chức năng tương tự giống như 
 5.	Giá báo gọi y tá Quick bell
 Quick bell là dòng sản phẩm có nguồn gốc từ trung quốc giá thành rất rẻ khoảng cách kết nối xa tuy nhiên độ bền không cao giá của nó rơi vào khoảng 150,000 VNĐ/ nút chuông và 900,000 VNĐ bảng thiết bị hiển thị
 Trên đây là toàn bộ những thông tin cơ bản nhất về giá hệ thống các loại báo gọi y tá trên thị trường mà tôi tổng hợp, hy vọng nó hữu ích với bạn.
+
 Xem thêm tin có liên quan
+
 [báo giá thiết bị gọi y tá 2018](http://chuonggoiyta.com/bao-gia-thiet-bi-bao-goi-y-ta-2018-nd,45758)
 
 
