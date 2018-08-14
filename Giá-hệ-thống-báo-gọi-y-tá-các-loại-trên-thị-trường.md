@@ -1,5 +1,7 @@
-Bạn đang có dự định sẽ mua [hệ thống báo gọi y tá](http://www.quickbell.vn/chuong-goi-y-ta-khong-day.html)? Bạn muốn biết giá hệ thống chuông báo gọi y tá của tất cả các loại trên thị trường để làm phép so sánh xem hệ thống nào phù hợp với ngân sách để đưa ra quyết định lựa chọn, nếu như bạn đang quan tâm đến những vấn đề tôi nêu bên trên thì việc cần làm ngay bây giờ là hãy xem hết bài viết này nhé chắc chắn bạn sẽ tìm thấy thứ mình cần đó.
-Tổng hợp giá hệ thống báo gọi y tá các loại trên thị trường 2018 như sau:
+Bạn đang có dự định sẽ mua [**hệ thống báo gọi y tá**](http://www.quickbell.vn/chuong-goi-y-ta-khong-day.html)? Bạn muốn biết giá hệ thống chuông báo gọi y tá của tất cả các loại trên thị trường để làm phép so sánh xem hệ thống nào phù hợp với ngân sách để đưa ra quyết định lựa chọn, nếu như bạn đang quan tâm đến những vấn đề tôi nêu bên trên thì việc cần làm ngay bây giờ là hãy xem hết bài viết này nhé chắc chắn bạn sẽ tìm thấy thứ mình cần đó.
+
+**Tổng hợp giá hệ thống báo gọi y tá các loại trên thị trường 2018 như sau:**
+
 1.	Giá hệ thống chuông báo gọi y tá syscall: 450,000 VNĐ đến 3000,000 VNĐ
 Syscall là dòng sản phẩm chuông báo gọi y tá không dây của Hàn Quốc chất lượng bền giá siêu rẻ, các dòng sản phẩm của Syscall sẽ có mức giá giao động khoảng 450,000 VNĐ một nút chuông báo gọi y tá 2 chức năng và 3000,000 VNĐ một màn hình hiển thị để có thể biết được mức giá chính xác bạn có thể tự nhân số lượng lên nhé
 2.	Giá hệ thống báo gọi y tá Analog Commax ( 417,000 VNĐ đến 7.084.000 VNĐ)
